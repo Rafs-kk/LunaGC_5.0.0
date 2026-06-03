@@ -1917,8 +1917,8 @@ public final class PacketOpcodes {
     public static final int ReliquaryFilterStateSaveNotify = 1;
     public static final int ReliquaryPromoteReq = 1;
     public static final int ReliquaryPromoteRsp = 1;
-    public static final int ReliquaryUpgradeReq = 1;
-    public static final int ReliquaryUpgradeRsp = 1;
+    public static final int ReliquaryUpgradeReq = 24032;
+    public static final int ReliquaryUpgradeRsp = 20217;
     public static final int RemoveBlacklistReq = 1;
     public static final int RemoveBlacklistRsp = 1;
     public static final int RemoveCustomDungeonReq = 1;
