@@ -1,10 +1,17 @@
 # LunaGC-5.0.0
 
-[简中](docs/README_zh-CN.md)
+My personal fork of the original repository, containing fixes to the artifact/reliquary enhancement system.
 
-My Discord https://discord.gg/8vSyTHVphj
+Changes:
+- Sets ReliquaryUpgradeReq to the observed 5.0 CmdId 24032.
+- Sets ReliquaryUpgradeRsp to the 5.0 CmdId 20217.
+- Adds fallback decoding for 5.0 ReliquaryUpgradeReq fields.
+- Manually encodes ReliquaryUpgradeRsp using the 5.0 all-in-one.proto layout.
 
-Please contribute actively to this repository
+Tested:
+- Sanctifying Essence enhancement works.
+- Artifact fodder enhancement works.
+- Enhancement UI updates immediately without relogging or switching tabs.
 
 # Setup Guide
 
