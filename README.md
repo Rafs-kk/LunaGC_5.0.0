@@ -174,25 +174,8 @@ Method 2:
 - You can combine the bold, italic and colored text
 - Restore to server-default UID: `/uid default`
 
-## What doesn't work
-- Wishing
-- Quests
-- Serenitea pot
-- Abyss
-- Mail
-- Battlepass
-- Events
-- Claiming AR/Commission rewards
-- Claiming bosses drops
-- City reputation
-- Character ascension
-- Gadgets
-- Forging
-- Some inventory stuff
-- Weapon refinement
-- Registration in-game using the box when logging in for first time (use console to make account instead)
-### Even more
-
 ## Credit
 
 Repository containing the original Proto [XilonenImpact](https://git.xeondev.com/reversedrooms/XilonenImpact/src/commit/92c687cae20ba2dda20ceabe338d6e4125b19f7e/hk4e_proto/out/cmd.rs)
+
+Original repository[Kei-Luna](https://github.com/Kei-Luna/LunaGC_5.0.0)
